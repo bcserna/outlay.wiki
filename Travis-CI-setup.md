@@ -1,5 +1,5 @@
 ### Task
-Set up continuous integration for the project, so that new commits are automatically built and pull request are checked.
+Set up continuous integration for the project, so that new commits are automatically built and pull requests are checked.
 
 ### Summary of changes
 - The Travis config file was added, this had to account for the *unusual* setup of the project, where the root of the Android project does not correspond to the root of the Git repository, but is instead nested inside another, additional `outlay` folder. We decided not to change this, but fix it by adopting the Travis config to it.

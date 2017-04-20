@@ -1,5 +1,3 @@
-# Travis CI setup
-
 ### Task
 Set up continuous integration for the project, so that new commits are automatically built and pull request are checked.
 

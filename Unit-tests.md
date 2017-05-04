@@ -2,6 +2,8 @@
 Create unit tests for the project.
 
 ### Summary of changes
+Added Mockito to the dependencies in the _build.gradle_ files
+
 Created unit tests for the following classes:
 - AnalysisPresenter
 - CategoriesPresenter
